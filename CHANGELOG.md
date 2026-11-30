@@ -1,5 +1,11 @@
 # @whitebeardeveloper/ui
 
+## 0.10.0
+
+### Minor Changes
+
+- 0130ff8: Add a reusable Button component.
+
 ## 0.9.0
 
 ### Minor Changes
