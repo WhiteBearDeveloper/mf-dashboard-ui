@@ -19,4 +19,7 @@ export type { SurfaceBlockProps } from "#components/SurfaceBlock/SurfaceBlock";
 export { FlexRow } from "#components/FlexRow/FlexRow";
 export type { FlexRowProps } from "#components/FlexRow/FlexRow";
 
+export { Button } from "#components/Button/Button";
+export type { ButtonProps } from "#components/Button/Button";
+
 export { getDashboardDate } from "#utils/date";
